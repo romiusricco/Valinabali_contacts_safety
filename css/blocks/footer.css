@@ -1,13 +1,24 @@
 .footer {
   background-color: #000000;
-  padding: 40px 0;
+  padding: 20px 0 31px;
+  color: #ffffff;
 }
 
-.footer__content {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  align-items: center;
-  gap: 20px;
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer__logo-link svg {
+  width: 152px;
+  height: 44px;
+}
+
+.footer__top-right {
+  display: flex;
+  gap: 40px;
+  /* tel 908+190=1098 → social 1138 */
 }
 
 .footer__info {
@@ -28,5 +39,113 @@
   color: rgba(255, 255, 255, 0.50);
   font-size: 14px;
   line-height: 18px;
+  margin: 0;
+}
+
+.footer__divider {
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  margin: 25px 0;
+  /* 64 → 89 → 114 */
+}
+
+.footer__body {
+  display: grid;
+  grid-template-columns: 200px 440px 188px 1fr;
+  column-gap: 40px;
+}
+
+.footer__col-title {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.64px;
+  text-transform: uppercase;
+  margin: 0 0 15px;
+  /* 114+20=134 → 149 */
+}
+
+.footer__lists {
+  display: grid;
+  grid-template-columns: 200px 200px;
+  column-gap: 40px;
+}
+
+.footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__link {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.50);
+}
+
+.footer__link:hover {
+  color: #ffffff;
+}
+
+.footer__pay {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.footer__pay svg {
+  flex-shrink: 0;
+}
+
+.footer__badges {
+  justify-self: end;
+  /* 1120 → 1280 */
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  /* 4×48 + 3×5 = 207 */
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 10px;
+}
+
+.footer__lang {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.50);
+}
+
+.footer__lang-flag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: #333438;
+  flex-shrink: 0;
+}
+
+.footer__copyright {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 16px;
+  color: rgba(255, 255, 255, 0.50);
   margin: 0;
 }
