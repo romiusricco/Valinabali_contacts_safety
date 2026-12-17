@@ -18,7 +18,6 @@
 .footer__top-right {
   display: flex;
   gap: 40px;
-  /* tel 908+190=1098 → social 1138 */
 }
 
 .footer__info {
@@ -29,23 +28,23 @@
 
 .footer__info-tel {
   color: #ffffff;
-  font-size: 32px;
+  font-size: 24px;
   font-weight: 700;
-  line-height: 36px;
+  line-height: 28px;
   letter-spacing: -0.02em;
 }
 
 .footer__info-description {
   color: rgba(255, 255, 255, 0.50);
-  font-size: 14px;
-  line-height: 18px;
+  font-size: 13px;
+  line-height: 16px;
   margin: 0;
+  align-self: flex-end;
 }
 
 .footer__divider {
   border-top: 1px solid rgba(255, 255, 255, 0.10);
   margin: 25px 0;
-  /* 64 → 89 → 114 */
 }
 
 .footer__body {
@@ -102,11 +101,9 @@
 
 .footer__badges {
   justify-self: end;
-  /* 1120 → 1280 */
   display: flex;
   flex-direction: column;
-  gap: 5px;
-  /* 4×48 + 3×5 = 207 */
+  gap: 2px;
 }
 
 .footer__bottom {
