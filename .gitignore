@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.map
+context.md
+_*.txt
+*.txt~
+.DS_Store
