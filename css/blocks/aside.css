@@ -31,10 +31,6 @@
     line-height: 20px;
 }
 
-.aside__card-link:hover {
-    color: #9E5FC4;
-}
-
 .aside__img {
     width: 100%;
     height: auto;

@@ -16,10 +16,6 @@
   border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
-.social__link:hover {
-  border-color: #ffffff;
-}
-
 .social__link svg {
   width: 24px;
   height: 24px;
