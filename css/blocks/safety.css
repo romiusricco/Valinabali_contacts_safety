@@ -5,7 +5,7 @@
 .safety__wrap {
     display: grid;
     grid-template-columns: 1fr 290px;
-    gap: 30px;
+    gap: 180px;
     justify-content: space-between;
 }
 
