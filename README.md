@@ -24,42 +24,15 @@
 
 ## Структура проекта
 
-```text
-.
-├── .gitignore
-├── archivcontext.md
 ├── contacts.html
 ├── safety.html
-├── CHANGES.md
 ├── css/
-│   ├── blocks/
-│   │   ├── breadcrumbs.css
-│   │   ├── btn.css
-│   │   ├── contacts.css
-│   │   ├── footer.css
-│   │   ├── header.css
-│   │   ├── safety.css
-│   │   └── social.css
-│   ├── global/
-│   │   ├── container.css
-│   │   ├── fonts.css
-│   │   ├── reboot.css
-│   │   └── visually-hidden.css
-│   └── style.css
-├── fonts/
-│   ├── Exo2-Bold.woff
-│   ├── Exo2-Bold.woff2
-│   ├── Exo2-Medium.woff
-│   ├── Exo2-Medium.woff2
-│   ├── Exo2-Regular.woff
-│   ├── Exo2-Regular.woff2
-│   ├── Exo2-SemiBold.woff
-│   └── Exo2-SemiBold.woff2
-└── images/
-    ├── contacts-img.png
-    ├── map-img.png
-    └── trip_things.png
-```
+│ ├── style.css # точка входа (@import)
+│ ├── global/ # fonts, reboot, container, visually-hidden
+│ └── blocks/ # header, breadcrumbs, btn, social,
+│ # contacts, safety, aside, docs, footer
+├── fonts/ # Exo-2: Regular, Medium, SemiBold, Bold
+└── images/ # фото офиса, карта, trip_things.jpg
 
 ## О доработке
 
@@ -69,4 +42,4 @@
 
 ## Лицензия
 
-Лицензия не указана.
+Код принадлежит заказчику VALINABALI. Условия использования и распространения — по договорённости с заказчиком.
