@@ -31,7 +31,7 @@
 .contacts__info {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .contacts__info-title {
