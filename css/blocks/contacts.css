@@ -1,6 +1,5 @@
 .contacts {
-  padding-top: 30px;
-  margin: 0 0 80px;
+  margin: 30px 0 80px;
 }
 
 .contacts__title {
@@ -8,13 +7,13 @@
   font-weight: 700;
   line-height: 40px;
   letter-spacing: -0.02em;
-  margin: 0 0 37px;
+  margin: 0 0 30px;
 }
 
 .contacts__wrap {
   display: grid;
   grid-template-columns: 500px 1fr;
-  gap: 100px;
+  gap: 130px;
   margin: 0 0 80px;
 }
 
@@ -26,27 +25,30 @@
 .contacts__wrap-info {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 15px 37px;
+  gap: 30px;
 }
 
 .contacts__info {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 8px;
 }
 
 .contacts__info-title {
   color: rgba(36, 36, 36, 0.50);
-  font-size: 15px;
-  line-height: 19px;
-  letter-spacing: 0.02em;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
+  width: 100%;
+  margin: 0;
 }
 
 .contacts__info-link {
-  font-size: 18px;
   font-weight: 600;
-  line-height: 22px;
+  font-size: 16px;
+  line-height: 20px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -59,7 +61,7 @@
 }
 
 .contacts__info-text {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 20px;
   margin: 0;
   display: flex;
@@ -72,6 +74,5 @@
 
 .contacts__btn {
   width: 230px;
-  height: 55px;
   margin-top: auto;
 }

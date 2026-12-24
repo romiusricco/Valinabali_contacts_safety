@@ -1,0 +1,76 @@
+.docs {
+    margin: 0 0 80px;
+}
+
+.docs__inner {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.docs__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.docs__card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #F6EEFB;
+    border-radius: 20px;
+    padding: 23px;
+}
+
+.docs__card svg {
+    width: 36px;
+    height: 44px;
+    flex-shrink: 0;
+}
+
+.docs__card-title {
+    font-size: 16px;
+    line-height: 20px;
+    margin: 0 0 5px;
+}
+
+.docs__card-desc {
+    font-size: 13px;
+    line-height: 16px;
+    color: rgba(36, 36, 36, 0.5);
+    margin: 0;
+}
+
+.docs__phone {
+    padding: 15px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24px;
+    gap: 12px;
+    margin-bottom: 5px;
+}
+
+.docs__phone svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.docs__caption {
+    text-align: center;
+}
+
+.docs__caption-title {
+    font-size: 16px;
+    line-height: 20px;
+    margin: 0;
+}
+
+.docs__caption-note {
+    font-size: 13px;
+    line-height: 16px;
+    color: rgba(36, 36, 36, 0.5);
+    margin: 0;
+}
